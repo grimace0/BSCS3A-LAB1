@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>About Me: Safin Suficiencia</title>
+  
+  <style>
+
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Helvetica", Arial, sans-serif;
+      background: linear-gradient(to bottom, lightblue 50%, white 50%);  
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 120px 20px 40px 20px; 
+      box-sizing: border-box;
+    }
+
+    .profile-card {
+      background: white;
+      width: 550px;
+      max-width: 100%;
+      border-radius: 24px;
+      padding: 40px 30px 30px 30px;
+      box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.05), 
+                  0px -15px 35px rgba(0, 0, 0, 0.05);
+      position: relative; 
+    }
+
+    .dog {
+      width: 180px;
+      height: 180px;
+      border: solid 10px lightblue; 
+      border-radius: 50%;
+      object-fit: cover;
+      position: absolute;
+      top: -95px; 
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    
+    marquee {
+      color: #718096;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 5px;
+      display: block;
+      margin-top: 85px;
+    }
+
+    .about {
+      font-size: 30px;
+      color: #4a5568;
+      text-align: center;
+      margin-top: 20px; 
+      margin-bottom: 20px;
+    }
+
+    .Info {
+      color: #4a5568;
+      font-size: 15px;
+      text-align: center;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      padding: 0 25px;
+    }
+
+  
+    .sub, .fav, .soc {
+      margin-top: 15px;
+      border: solid 1px #e2e8f0;
+      background-color: #f8fafc;
+      padding: 18px 25px;
+      border-radius: 16px;
+      text-align: left;
+      transition: all 0.3s ease;
+    }
+
+    .sub:hover, .fav:hover, .soc:hover {
+      transform: translateY(3px);
+      box-shadow: 0px 8px 20px rgba(173, 216, 230, 0.3);
+      border-color: bfd7ea;
+      background-color: #ffffff;
+    }
+
+    .sub p, .fav p, .soc p {
+      margin: 0 0 12px 0;
+      color: #1a202c;
+      font-size: 15px;
+      letter-spacing: 0.3px;
+    }
+
+    ul, ol {
+      margin: 0;
+      padding-left: 20px;
+      color: #4a5568;
+      font-size: 14px;
+    }
+
+    li {
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+
+    .soc ul {
+      list-style: none;
+      padding: 0;
+      display: flex; 
+      gap: 50px;
+      padding-left: 5px;
+    }
+
+    .soc a {
+      text-decoration: none;
+      font-weight: 50;
+      position: relative;
+    }
+
+    .soc a::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      transform: scaleX(0);
+      height: 2px;
+      bottom: -2px;
+      left: 0;
+      background-color: currentColor;
+      transform-origin: bottom right;
+      transition: transform 0.25s ease-out;
+    }
+
+    .soc a:hover::after {
+      transform: scaleX(1);
+      transform-origin: bottom left;
+    }
+
+    
+    .fb {
+      color: #2d3748; 
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+
+    .fb:hover {
+      color: #1877F2; 
+    }
+
+    .ig {
+      color: #2d3748; 
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+
+    .ig:hover {
+      color: #d62976; 
+    }
+
+    .twit {
+      color: #2d3748; 
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+
+    .twit:hover {
+      color: #0f1419; 
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="profile-card">
+    
+    <img class="dog" src="https://media.tenor.com/PGTXc_D46Y4AAAAe/yeah-okay-dog.png" alt="Detective Dog">
+    
+    <marquee scrollamount="8"> SAFIN SUFICIENCIA </marquee>
+
+    <h1 class="about"> About me </h1>
+    
+    <p class="Info"> Hello! I'm a 21-year-old Computer Science student at the University of St. La Salle - Bacolod. </p>
+  
+    <div class="sub">
+      <p class="Subjects"><strong> Subjects </strong></p>
+      <ul>
+        <li> 3d Animation </li>
+        <li> Game Programming </li>
+        <li> Cloud Based </li> 
+      </ul>
+    </div>
+
+    <div class="fav">
+      <p class="Food"><strong> Favorite Food </strong></p>
+      <ol>
+        <li> Tacos </li>
+        <li> Shawarma </li>
+        <li> Burrito </li>
+      </ol>
+    </div>
+
+    <div class="soc">
+      <p class="Socials"><strong> Social Media </strong></p>
+      <ul>
+        <li><a class="fb" href="https://www.facebook.com/iHunted3" target="_blank"> Facebook </a></li>
+        <li><a class="ig" href="https://www.instagram.com/54f1n_0/" target="_blank"> Instagram </a></li>
+        <li><a class="twit" href="https://x.com/necr0th_" target="_blank"> Twitter </a></li>
+      </ul>
+    </div>
+
+  </div>
+   
+</body>
+</html>
